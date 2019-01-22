@@ -1,5 +1,5 @@
 21th Jan 2019:
-1) Compare wikipedia Entity Extraction with AmbienceNLU 
+1) Compare wikipedia Entity Extraction with [AmbienceNLU](https://github.com/ambiverse-nlu/ambiverse-nlu)
 ---------------------------------------------------------------
 
 18th Jan 2019:
