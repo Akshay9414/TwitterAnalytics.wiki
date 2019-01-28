@@ -1,3 +1,7 @@
+28th Jan 2019:
+1) Store both Entity Extraction Method (Wikipedia & AmbienceNLU)
+2) News & Twitter Analytics on same page in Dashboard site
+
 21th Jan 2019:
 1) Compare wikipedia Entity Extraction with [AmbienceNLU](https://github.com/ambiverse-nlu/ambiverse-nlu)
 ---------------------------------------------------------------
