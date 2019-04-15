@@ -1,5 +1,5 @@
 1st April 2019:
-1) Sub network on dashboard completed
+1) Sub-network on dashboard completed
 2) Download whole content of the news from all news source
 ---------------------------------------------------------------
 
