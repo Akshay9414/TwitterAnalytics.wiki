@@ -30,6 +30,7 @@
 
 21st Jan 2019:
 1) Compare wikipedia Entity Extraction with [AmbiverseNLU](https://github.com/ambiverse-nlu/ambiverse-nlu)
+2) Post example demos of the given news articles
 ---------------------------------------------------------------
 
 18th Jan 2019:
