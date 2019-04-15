@@ -1,9 +1,11 @@
 1st April 2019:
-1) .
+1) Sub network on dashboard completed
+2) Download whole content of the news from all news source
 ---------------------------------------------------------------
 
 18th March 2019:
-1) .
+1) Dashboard website - Trending Entities, Network Visualization completed
+2) Sub-network Visualization pending
 ---------------------------------------------------------------
 
 11th March 2019:
